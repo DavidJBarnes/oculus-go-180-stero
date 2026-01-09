@@ -1,0 +1,24 @@
+# Stereo Image Generator for Oculus Go
+# Python 3.8+ required
+
+# Core image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Progress bars for batch processing
+tqdm>=4.65.0
+
+# Deep learning for depth estimation
+torch>=2.0.0
+torchvision>=0.15.0
+
+# MiDaS depth model dependencies
+timm>=0.9.0
+transformers>=4.30.0
+
+# Optional: For faster image loading
+# imageio>=2.31.0
+
+# Optional: For GPU monitoring
+# gpustat>=1.1.0
