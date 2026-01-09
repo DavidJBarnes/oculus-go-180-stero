@@ -38,8 +38,8 @@ pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
 ### Single Image
 
 ```bash
-# Generate depth map
-python generate_depth_maps.py input/my_image.png -o depth/
+# Generate depth map (processes all images in directory)
+python generate_depth_maps.py input/ -o depth/
 
 # Create stereo pair
 python create_stereo.py input/my_image.png depth/my_image_depth.png -o output/
@@ -62,6 +62,9 @@ python batch_process.py input/ depth/ -o output/
 
 ```
 python generate_depth_maps.py <input_dir> [options]
+
+Arguments:
+  input_dir              Directory containing source images (not a single file)
 
 Options:
   -o, --output DIR     Output directory (default: ./depth)
