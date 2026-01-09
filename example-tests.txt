@@ -1,0 +1,14 @@
+python create_stereo.py input/test2.png depth/test2_depth.png -o output/test2-40.png -s 80 -d 1
+python create_stereo.py input/test2.png depth/test2_depth.png -o output/test2-60.png -s 80 -d 1.2
+python create_stereo.py input/test2.png depth/test2_depth.png -o output/test2-80.png -s 80 -d 1.5
+
+# Light smoothing
+python create_stereo.py input/test3.png depth/test3_depth.png -o output/ -s 60 --smooth 15
+
+# I like this:
+python create_stereo.py input/input1.png depth/input1_depth.png -o output/ -s 30 --smooth 30
+python create_stereo.py input/input2.png depth/input2_depth.png -o output/ -s 30 --smooth 30
+python create_stereo.py input/input3.png depth/input3_depth.png -o output/ -s 30 --smooth 30
+python create_stereo.py input/input4.png depth/input4_depth.png -o output/ -s 30 --smooth 30
+python create_stereo.py input/input5.png depth/input5_depth.png -o output/ -s 30 --smooth 30
+python create_stereo.py input/input6.png depth/input6_depth.png -o output/ -s 30 --smooth 30
